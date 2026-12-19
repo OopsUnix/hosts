@@ -1,19 +1,19 @@
 # Steam Hosts Start
-23.217.45.20		steam-chat.com
-23.217.45.20		steamcommunity.com
-23.217.45.20		www.steamcommunity.com
-23.58.157.25		api.steampowered.com
-69.192.25.144		help.steampowered.com
-23.50.71.81		store.steampowered.com
-23.221.227.7		media.steampowered.com
-23.58.157.8		login.steampowered.com
-23.217.41.237		checkout.steampowered.com
-140.248.151.52		community.steamstatic.com
-23.3.75.197		avatars.akamai.steamstatic.com
-23.221.227.184		cdn.akamai.steamstatic.com
-23.12.145.50		community.akamai.steamstatic.com
-23.223.247.217		store.akamai.steamstatic.com
-23.15.3.90		steamcdn-a.akamaihd.net
-# Update Time: 2026-12-19 02:00:52 (UTC+8) 
+2.18.200.226		steam-chat.com
+2.18.200.226		steamcommunity.com
+23.45.136.230		www.steamcommunity.com
+23.212.62.215		api.steampowered.com
+23.203.226.95		help.steampowered.com
+2.18.201.213		store.steampowered.com
+23.44.175.70		media.steampowered.com
+23.212.62.196		login.steampowered.com
+184.86.105.22		checkout.steampowered.com
+151.101.23.52		community.steamstatic.com
+23.44.175.75		avatars.akamai.steamstatic.com
+23.44.175.70		cdn.akamai.steamstatic.com
+23.44.175.68		community.akamai.steamstatic.com
+23.44.175.68		store.akamai.steamstatic.com
+23.219.78.81		steamcdn-a.akamaihd.net
+# Update Time: 2026-12-20 01:30:18 (UTC+8) 
 # Update URL: https://raw.githubusercontent.com/oopsunix/hosts/main/hosts_steam
 # Steam Hosts End
