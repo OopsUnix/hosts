@@ -1,80 +1,80 @@
 # GitHub Hosts Start
-185.199.109.153		github.io
-52.224.38.193		github.dev
+185.199.108.153		github.io
+20.99.227.183		github.dev
 185.199.108.105		github.blog
-140.82.112.17		github.community
-185.199.108.153		githubstatus.com
-140.82.114.4		github.com
-140.82.112.26		alive.github.com
-140.82.114.6		api.github.com
+140.82.113.17		github.community
+185.199.109.153		githubstatus.com
+172.182.252.133		github.com
+140.82.113.25		alive.github.com
+172.182.252.137		api.github.com
 #		assets-cdn.github.com
 140.82.114.21		central.github.com
-140.82.113.10		codeload.github.com
-140.82.112.21		collector.github.com
-140.82.114.3		gist.github.com
-140.82.112.26		live.github.com
+20.172.24.161		codeload.github.com
+140.82.114.21		collector.github.com
+4.236.95.112		gist.github.com
+140.82.113.25		live.github.com
 185.199.109.215		github.githubassets.com
-185.199.110.133		avatars.githubusercontent.com
-185.199.108.133		avatars0.githubusercontent.com
+185.199.109.133		avatars.githubusercontent.com
+185.199.109.133		avatars0.githubusercontent.com
 185.199.108.133		avatars1.githubusercontent.com
-185.199.108.133		avatars2.githubusercontent.com
-185.199.108.133		avatars3.githubusercontent.com
+185.199.109.133		avatars2.githubusercontent.com
+185.199.110.133		avatars3.githubusercontent.com
 185.199.108.133		avatars4.githubusercontent.com
-185.199.109.133		avatars5.githubusercontent.com
-185.199.111.133		camo.githubusercontent.com
-185.199.108.133		cloud.githubusercontent.com
-4.249.131.160		copilot-proxy.githubusercontent.com
+185.199.108.133		avatars5.githubusercontent.com
+185.199.110.133		camo.githubusercontent.com
+185.199.109.133		cloud.githubusercontent.com
+138.91.182.224		copilot-proxy.githubusercontent.com
 185.199.108.133		desktop.githubusercontent.com
 185.199.108.133		favicons.githubusercontent.com
 185.199.111.133		raw.githubusercontent.com
-185.199.109.133		media.githubusercontent.com
-185.199.108.133		objects.githubusercontent.com
-185.199.109.133		user-images.githubusercontent.com
+185.199.108.133		media.githubusercontent.com
+185.199.110.133		objects.githubusercontent.com
+185.199.108.133		user-images.githubusercontent.com
 13.107.42.16		pipelines.actions.githubusercontent.com
-52.216.93.134		github-cloud.s3.amazonaws.com
-16.15.253.29		github-com.s3.amazonaws.com
-16.15.237.224		github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.112.146		github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.236.105		github-production-user-asset-6210df.s3.amazonaws.com
+16.15.156.220		github-cloud.s3.amazonaws.com
+16.15.252.17		github-com.s3.amazonaws.com
+54.231.195.18		github-production-release-asset-2e65be.s3.amazonaws.com
+52.216.245.48		github-production-repository-file-5c1aeb.s3.amazonaws.com
+54.231.224.242		github-production-user-asset-6210df.s3.amazonaws.com
 185.199.108.133		github.map.fastly.net
-146.75.105.194		github.global.ssl.fastly.net
-150.171.110.195		vscode.dev
+151.101.201.194		github.global.ssl.fastly.net
+150.171.109.150		vscode.dev
 # GitHub Hosts End
 
 # Steam Hosts Start
-23.60.175.16		steam-chat.com
-23.60.175.16		steamcommunity.com
-23.60.175.16		www.steamcommunity.com
-2.21.9.239		api.steampowered.com
-23.64.248.226		help.steampowered.com
-23.220.200.93		store.steampowered.com
-23.195.81.57		media.steampowered.com
-104.119.189.219		login.steampowered.com
-23.50.34.7		checkout.steampowered.com
-151.101.163.52		community.steamstatic.com
-23.195.81.80		avatars.akamai.steamstatic.com
-23.195.81.97		cdn.akamai.steamstatic.com
-23.195.81.96		community.akamai.steamstatic.com
-23.195.81.75		store.akamai.steamstatic.com
-23.54.76.12		steamcdn-a.akamaihd.net
+23.45.136.230		steam-chat.com
+23.45.136.230		steamcommunity.com
+23.45.136.230		www.steamcommunity.com
+23.212.62.207		api.steampowered.com
+23.203.226.95		help.steampowered.com
+23.45.138.131		store.steampowered.com
+23.67.33.105		media.steampowered.com
+23.212.62.210		login.steampowered.com
+184.86.105.22		checkout.steampowered.com
+151.101.43.52		community.steamstatic.com
+23.67.33.105		avatars.akamai.steamstatic.com
+23.192.228.18		cdn.akamai.steamstatic.com
+23.192.228.12		community.akamai.steamstatic.com
+23.192.228.24		store.akamai.steamstatic.com
+23.212.62.90		steamcdn-a.akamaihd.net
 # Steam Hosts End
 
 # TMDB Hosts Start
-108.159.227.40		www.themoviedb.org
-13.249.141.70		api.themoviedb.org
-169.150.236.97		image.tmdb.org
-13.32.205.113		api.tmdb.org
+13.226.38.29		www.themoviedb.org
+108.138.246.57		api.themoviedb.org
+143.244.50.87		image.tmdb.org
+52.85.151.115		api.tmdb.org
 # TMDB Hosts End
 
 # Google_Translate Hosts Start
-192.178.210.95		translate.googleapis.com
-142.251.155.119		translate.google.com
+142.251.218.234		translate.googleapis.com
+142.251.150.119		translate.google.com
 # Google_Translate Hosts End
 
 # wallhaven Hosts Start
 104.26.11.35		wallhaven.cc
-104.26.11.35		th.wallhaven.cc
+172.67.74.111		th.wallhaven.cc
 # wallhaven Hosts End
 
-# Update Time: 2026-12-21 01:39:54 (UTC+8) 
+# Update Time: 2026-12-22 05:36:59 (UTC+8) 
 # Update URL: https://raw.githubusercontent.com/oopsunix/hosts/main/hosts
